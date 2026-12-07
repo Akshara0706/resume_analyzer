@@ -1,0 +1,74 @@
+# =============================================================================
+# AI-Powered Smart Resume Analyser — .gitignore
+# =============================================================================
+
+# --- Virtual environment -----------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python bytecode & caches ------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Distribution / packaging ------------------------------------------------
+*.egg-info/
+*.egg
+dist/
+build/
+wheels/
+*.whl
+*.tar.gz
+
+# --- Streamlit -----------------------------------------------------------------
+.streamlit/secrets.toml
+
+# --- Environment variables & secrets -----------------------------------------
+.env
+.env.*
+*.env
+secrets.toml
+config.toml
+
+# --- Uploaded / temporary files ----------------------------------------------
+*.pdf
+*.docx
+*.doc
+uploaded_*
+temp_*
+tmp_*
+*.tmp
+
+# --- macOS system files -------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# --- IDE / editor files -------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# --- Jupyter notebooks (if added later) --------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Logs & coverage ----------------------------------------------------------
+*.log
+*.out
+htmlcov/
+.coverage
+coverage.xml
