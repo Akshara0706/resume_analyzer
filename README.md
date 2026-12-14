@@ -121,7 +121,7 @@ python -m spacy download en_core_web_md
 streamlit run app.py
 ```
 
-Open **http://localhost:8501** in your browser.
+Open **https://resumeanalyzer-ucp33uhrxgkmhsszcquudr.streamlit.app/** in your browser.
 
 ---
 
